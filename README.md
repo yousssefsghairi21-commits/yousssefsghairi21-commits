@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="./banner.png" width="100%" />
+  <img src="./1000083484.jpg" alt="Youssef Sghairi - Junior Data Analyst" width="100%">
 </p>
+
 # 👋 Hi, I'm Youssef Sghairi
 
 ### Junior Data Analyst | BI Analyst
