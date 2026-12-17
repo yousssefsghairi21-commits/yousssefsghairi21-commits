@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./1000083484.jpg" alt="Youssef Sghairi - Junior Data Analyst" width="100%">
+  <img src="./banner.png" width="100%" alt="Youssef Sghairi - Data Analyst">
 </p>
 
 # 👋 Hi, I'm Youssef Sghairi
