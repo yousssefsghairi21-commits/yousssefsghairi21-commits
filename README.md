@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hi, I'm Youssef Sghairi
 
-<!--
-**yousssefsghairi21-commits/yousssefsghairi21-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Data Analyst | BI Analyst
 
-Here are some ideas to get you started:
+Master's Degree in Business Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Turning Data into Insights.
+
+## 🛠 Technical Skills
+
+- Python
+- SQL
+- Power BI
+- QlikView
+- ETL
+- Predictive Analytics
+- Machine Learning
+
+## 📊 Featured Projects
+
+- Banking Data Analytics
+- ETL Data Pipeline with Python
+- Financial Time Series Forecasting
+- Power BI Dashboard
+
+## 🎓 Education
+
+Master's Degree in Business Analytics
+Esprit School of Business
+
+## 💼 Experience
+
+- BIAT — Business Intelligence Intern
+- Novencia — Full-Stack Developer
+- CTN — Web Development Intern
+
+## 🌐 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/)
